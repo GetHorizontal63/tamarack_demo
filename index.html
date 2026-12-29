@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tamarack: your films, series and music, at home</title>
+  <meta name="description" content="Tamarack plays the films, series and music on your own server. Try it in your browser, with nothing to install." />
+  <meta name="theme-color" content="#0A1220" />
+  <link rel="icon" href="icons/tamarack-64.png" />
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="site.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icons/tamarack-192.png" alt="" width="38" height="38" />Tamarack</a>
+    <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+    <nav id="menu">
+      <a href="#watch">Watch</a><a href="#library">Library</a><a href="#layouts">Layouts</a><a href="#devices">Devices</a><a href="#questions">Questions</a>
+      <a class="btn" href="app/">Open the demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wall" aria-hidden="true"></div>
+    <div class="wrap">
+      <h1>Your own cinema,<br /><span class="typed" data-words="for film night|for the family|for the music|for home">for film night</span></h1>
+      <p>Films, series, music and live channels from the server in your cupboard. No subscription, and nothing disappears at the end of the month.</p>
+      <a class="btn big" href="app/">Try the demo</a>
+      <span class="hand">no sign-up, it runs right here</span>
+    </div>
+  </section>
+
+  <section class="split" id="watch">
+    <div class="wrap">
+      <div class="tv"><div class="screen"><img src="app/api/images/still-sintel.jpg" alt="A scene from Sintel" width="1280" height="545" /><a class="play" href="app/#/play/102" aria-label="Play Sintel in the demo"></a></div></div>
+      <div>
+        <h2>Press play on something you own</h2>
+        <p>Put your files in a folder. Tamarack finds the posters, sorts out the seasons and remembers where everyone stopped. If a file won't play on somebody's phone, the server converts it as they watch.</p>
+        <ul class="ticks">
+          <li>Everyone keeps their own place, favourites and playlists</li>
+          <li>Age limits for the children, on every page and channel</li>
+          <li>Watch together from different sofas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cards" id="library">
+    <div class="wrap">
+      <h2>One home for all of it</h2>
+      <div class="row">
+        <a href="app/#/library/1"><img src="app/api/images/still-spring.jpg" alt="" loading="lazy" style="object-position:37%" /><span><b>Films</b>From silent to brand new</span></a>
+        <a href="app/#/library/2"><img src="app/api/images/still-llama3.jpg" alt="" loading="lazy" /><span><b>Series</b>Pick up at the next episode</span></a>
+        <a href="app/#/library/4"><img class="tall" src="app/api/images/cover-tale.jpg" alt="" loading="lazy" /><span><b>Music</b>Albums, playlists, lyrics</span></a>
+        <a href="app/#/live"><img src="app/api/images/still-friday.jpg" alt="" loading="lazy" style="object-position:72%" /><span><b>Live TV</b>Channels made of your own films</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="layouts" id="layouts">
+    <div class="wrap">
+      <h2>Arrange it your way</h2>
+      <p>Three layouts, the same library. Each person picks their own and can change their mind.</p>
+      <div class="tabs" role="tablist" aria-label="Layouts">
+        <button role="tab" id="t-classic" aria-controls="shot" aria-selected="true" data-layout="classic" data-text="Big pictures and rows of posters, for browsing from the sofa.">Cinema</button>
+        <button role="tab" id="t-tube" aria-controls="shot" aria-selected="false" tabindex="-1" data-layout="tube" data-text="A guide down the side and a wall of videos, with what's next beside the player.">Video site</button>
+        <button role="tab" id="t-stream" aria-controls="shot" aria-selected="false" tabindex="-1" data-layout="stream" data-text="Your channels first: what's on now, who's live, and the schedule beside the picture.">Live channels</button>
+      </div>
+      <div id="shot" role="tabpanel" aria-labelledby="t-classic">
+        <div class="browser"><img src="shots/classic.jpg" alt="Tamarack's home page in this layout" width="1360" height="850" loading="lazy" /></div>
+        <p><span class="says">Big pictures and rows of posters, for browsing from the sofa.</span> <a class="open" href="app/?layout=classic#/">Open the demo like this</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="devices" id="devices">
+    <div class="wrap">
+      <div>
+        <h2>On whatever screen is nearest</h2>
+        <p>The browser on any computer, apps for Android and Windows, and a channel for Roku. Start in the kitchen, finish in the living room.</p>
+        <a class="btn line" href="app/">See it in this browser</a>
+      </div>
+      <div class="kit">
+        <div class="laptop"><img src="shots/classic.jpg" alt="Tamarack on a laptop" loading="lazy" /></div>
+        <div class="phone"><img src="shots/phone.jpg" alt="Tamarack on a phone" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="questions">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details open><summary>What am I trying, exactly?</summary><p>The real Tamarack, with a sample library. Everything it would ask a server is answered inside this tab, so you can add libraries, build channels, open tickets and break things. Close the tab and it's all forgotten.</p></details>
+      <details><summary>Where do the films and music come from?</summary><p>They're in the public domain or shared under a Creative Commons licence, and play from the Internet Archive. <a href="credits.html">The credits</a> list every one. The first few seconds can be slow when the Archive is busy.</p></details>
+      <details><summary>Can I see the administrator's side?</summary><p>Yes. You're signed in as the administrator: open <a href="app/#/admin">Administration</a> from the menu at the top right. The Demo button in the corner switches to a family member or a child's account.</p></details>
+      <details><summary>My folders are named in a way nobody else would understand</summary><p>That's what custom libraries are for. Drag the pieces into the order your folders use, and see straight away which files fit. The demo's Classroom Reels are filed like that: look under <a href="app/#/admin/libraries">Libraries</a>.</p></details>
+      <details><summary>What if something's wrong with a film?</summary><p>Anyone can report it from the film itself, or from the player at the moment it happens. The ticket goes to the administrator, who can answer it and close it.</p></details>
+      <details><summary>What doesn't work here?</summary><p>Whatever needs a real server or somebody else's service: downloads, YouTube, looking up artwork, sending notifications and converting files.</p></details>
+    </div>
+  </section>
+
+  <section class="call">
+    <div class="wrap"><h2>The lights are down. Pick something.</h2><a class="btn dark" href="app/">Open the demo</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div><a class="brand" href="index.html"><img src="icons/tamarack-192.png" alt="" width="34" height="34" />Tamarack</a><p>A media server for one household. This site is a demonstration.</p></div>
+    <div><h3>Watch</h3><a href="app/#/library/1">Films</a><a href="app/#/library/2">Series</a><a href="app/#/live">Live TV</a><a href="app/#/collections">Collections</a></div>
+    <div><h3>Listen</h3><a href="app/#/library/4">Music</a><a href="app/#/library/4/album/2103">Jazz Sampler</a><a href="app/#/library/4/album/2104">Goldberg Variations</a></div>
+    <div><h3>Look behind</h3><a href="app/#/admin">Administration</a><a href="app/#/admin/tickets">Tickets</a><a href="app/#/admin/libraries">Custom libraries</a><a href="credits.html">Credits and licences</a></div>
+  </div>
+  <div class="base"><div class="wrap">Sample media belongs to its makers and is used under the licences in <a href="credits.html">the credits</a>.</div></div>
+</footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>
